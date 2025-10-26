@@ -1,0 +1,5 @@
+{
+  "name": "Gemini TTS Studio",
+  "description": "An elegant and professional web application to generate high-quality speech from text using the Gemini TTS model. Features single-speaker and multi-speaker synthesis with various voice options.",
+  "requestFramePermissions": []
+}
